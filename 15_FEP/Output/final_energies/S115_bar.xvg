@@ -1,0 +1,37 @@
+# This file was created Sat Dec 19 13:18:32 2026
+# Created by:
+#                       :-) GROMACS - gmx bar, 2023.3 (-:
+# 
+# Executable:   /usr/local/gromacs/bin/gmx
+# Data prefix:  /usr/local/gromacs
+# Working dir:  /home/ataul/rinku_p5_fep/S115_R1/collected_mdps
+# Command line:
+#   gmx bar -f md0.xvg md10.xvg md11.xvg md12.xvg md13.xvg md14.xvg md15.xvg md16.xvg md17.xvg md18.xvg md19.xvg md1.xvg md20.xvg md2.xvg md3.xvg md4.xvg md5.xvg md6.xvg md7.xvg md8.xvg md9.xvg -o -oi
+# gmx bar is part of G R O M A C S:
+#
+# Georgetown Riga Oslo Madrid Amsterdam Chisinau Stockholm
+#
+@    title "Free energy differences"
+@    xaxis  label "\xl\f{}"
+@    yaxis  label "\xD\f{}G (kT)"
+@TYPE xydy
+ 0.500  0.01  0.04
+ 1.500 -0.27  0.06
+ 2.500 -0.61  0.03
+ 3.500 -0.53  0.05
+ 4.500 -0.19  0.03
+ 5.500  0.16  0.02
+ 6.500  0.49  0.03
+ 7.500  0.76  0.01
+ 8.500  0.98  0.05
+ 9.500  1.19  0.04
+10.500  1.33  0.04
+11.500  0.92  0.05
+12.500  0.43  0.06
+13.500 -0.06  0.12
+14.500 -1.07  0.16
+15.500 -3.66  0.20
+16.500 -6.22  0.08
+17.500 -5.08  0.05
+18.500 -2.73  0.07
+19.500 -0.62  0.09

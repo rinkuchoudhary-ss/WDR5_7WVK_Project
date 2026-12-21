@@ -1,0 +1,6 @@
+Metric,Value,Performance Level
+Accuracy,0.866667,Good
+ROC AUC,0.91,Very Good
+F1 Score,0.862434,Good
+Precision,0.867424,N/A
+Recall,0.866667,N/A

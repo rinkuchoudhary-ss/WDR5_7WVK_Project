@@ -1,0 +1,15 @@
+# Scientific data: never let Git rewrite line endings or try to merge content.
+# Checksums and parsers depend on the bytes being exactly as produced.
+* -text
+
+*.zip      binary
+*.part01   binary
+*.part02   binary
+*.docx     binary
+*.pdf      binary
+*.png      binary
+*.jpg      binary
+*.xtc      binary
+*.trr      binary
+*.edr      binary
+*.tpr      binary

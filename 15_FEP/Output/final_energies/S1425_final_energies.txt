@@ -1,0 +1,25 @@
+Final results in kJ/mol:
+
+point      0 -      1,   DG  3.58 +/-  0.13
+point      1 -      2,   DG  3.40 +/-  0.09
+point      2 -      3,   DG  2.63 +/-  0.10
+point      3 -      4,   DG  2.08 +/-  0.16
+point      4 -      5,   DG  2.60 +/-  0.15
+point      5 -      6,   DG  3.14 +/-  0.10
+point      6 -      7,   DG  3.32 +/-  0.11
+point      7 -      8,   DG  3.76 +/-  0.06
+point      8 -      9,   DG  4.11 +/-  0.12
+point      9 -     10,   DG  3.80 +/-  0.15
+point     10 -     11,   DG  3.47 +/-  0.06
+point     11 -     12,   DG  2.86 +/-  0.15
+point     12 -     13,   DG  2.24 +/-  0.30
+point     13 -     14,   DG  1.01 +/-  0.24
+point     14 -     15,   DG -2.18 +/-  0.52
+point     15 -     16,   DG -6.12 +/-  0.44
+point     16 -     17,   DG -11.20 +/-  0.23
+point     17 -     18,   DG -11.67 +/-  0.30
+point     18 -     19,   DG -6.61 +/-  0.11
+point     19 -     20,   DG -1.09 +/-  0.02
+
+total      0 -     20,   DG  3.13 +/-  1.29
+

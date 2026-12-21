@@ -1,0 +1,7 @@
+Selection,Ligand,Note,SilicoDock_top1,Pose,CHEMPLP,LigandLock_kcal_per_mol,SilicoScreen_Probability,AD_Overall,Ligand_atoms,Smiles
+cocr,6IQ,6IQ co-crystal reference,6.824469566,pose_09.sdf,-82.56,-6.3,,,28,
+1,S115,selected candidate,5.695304871,pose_05.sdf,-80.28,-6.3,0.6227032,True,59,Cc1c(F)ccc(C(=O)Nc2cc(-c3ccncc3)ccc2N2CCN(CCO)CC2)c1Cl
+2,S1425,selected candidate,5.621800423,pose_05.sdf,-80.26,-6.5,0.8960594,True,56,CN1CCN(c2ccc(-c3cn(C)cn3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1
+3,S1594,selected candidate,3.419911861,pose_01.sdf,-80.01,-6.9,0.63374174,True,68,CN1CCN(c2ccc(C(=O)OC3CCCCC3)cc2NC(=O)c2ccc(S(C)(=O)=O)cc2)CC1
+4,S1215,selected candidate,3.578819752,pose_08.sdf,-80.29,-7.1,0.9130779,True,59,Cc1cc(C)c(F)c(C(=O)Nc2cc(C#CCCN)ccc2N2CCN(C)CC2)c1
+5,S1285,selected candidate,5.315596104,pose_02.sdf,-80.21,-6.8,0.9357987,True,59,COc1ncc(C(=O)Nc2cc(-c3ccc(C#N)cc3)ccc2N2CCN(C)CC2)c(C(F)(F)F)n1

@@ -1,0 +1,2 @@
+split,num_samples,loss,accuracy,roc_auc,f1_score,precision,recall
+train,118,0.395262,0.838983,0.882549,0.830045,0.83984,0.838983

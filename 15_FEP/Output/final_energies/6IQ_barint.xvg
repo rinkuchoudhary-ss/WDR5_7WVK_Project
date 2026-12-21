@@ -1,0 +1,37 @@
+# This file was created Fri Dec 18 03:31:20 2026
+# Created by:
+#                       :-) GROMACS - gmx bar, 2024.3 (-:
+# 
+# Executable:   /opt/gromacs/2024.3/bin/gmx
+# Data prefix:  /opt/gromacs/2024.3
+# Working dir:  /home1/gromacs/rinku_p5_fep/6IQ_R1/collected_mdps
+# Command line:
+#   gmx bar -f md0.xvg md10.xvg md11.xvg md12.xvg md13.xvg md14.xvg md15.xvg md16.xvg md17.xvg md18.xvg md19.xvg md1.xvg md2.xvg md3.xvg md4.xvg md5.xvg md6.xvg md7.xvg md8.xvg md9.xvg -o -oi
+# gmx bar is part of G R O M A C S:
+#
+# Gnomes, ROck Monsters And Chili Sauce
+#
+@    title "Free energy integral"
+@    xaxis  label "\xl\f{}"
+@    yaxis  label "\xD\f{}G (kT)"
+@TYPE xy
+     0  0.00
+     1  0.29
+     2  1.87
+     3  4.68
+     4  7.93
+     5  9.87
+     6 10.60
+     7 10.46
+     8  9.56
+     9  8.33
+    10  6.92
+    11  5.25
+    12  3.53
+    13  1.86
+    14  0.18
+    15 -1.55
+    16 -3.29
+    17 -5.04
+    18 -6.78
+    19 -8.52

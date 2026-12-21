@@ -1,0 +1,37 @@
+# This file was created Mon Dec 21 08:46:01 2026
+# Created by:
+#                       :-) GROMACS - gmx bar, 2023.3 (-:
+# 
+# Executable:   /usr/local/gromacs/bin/gmx
+# Data prefix:  /usr/local/gromacs
+# Working dir:  /home/ataul/rinku_p5_fep/S1594_R1/collected_mdps
+# Command line:
+#   gmx bar -f md0.xvg md10.xvg md11.xvg md12.xvg md13.xvg md14.xvg md15.xvg md16.xvg md17.xvg md18.xvg md19.xvg md1.xvg md20.xvg md2.xvg md3.xvg md4.xvg md5.xvg md6.xvg md7.xvg md8.xvg md9.xvg -o -oi
+# gmx bar is part of G R O M A C S:
+#
+# GROningen Mixture of Alchemy and Childrens' Stories
+#
+@    title "Free energy differences"
+@    xaxis  label "\xl\f{}"
+@    yaxis  label "\xD\f{}G (kT)"
+@TYPE xydy
+ 0.500  0.53  0.07
+ 1.500  0.37  0.07
+ 2.500  0.38  0.08
+ 3.500  0.57  0.11
+ 4.500  0.51  0.09
+ 5.500  0.54  0.03
+ 6.500  0.87  0.07
+ 7.500  1.44  0.06
+ 8.500  1.78  0.04
+ 9.500  1.79  0.04
+10.500  1.69  0.04
+11.500  1.45  0.04
+12.500  1.00  0.06
+13.500  0.34  0.13
+14.500 -0.99  0.20
+15.500 -3.81  0.38
+16.500 -5.65  0.17
+17.500 -5.42  0.04
+18.500 -3.02  0.01
+19.500 -0.47  0.01

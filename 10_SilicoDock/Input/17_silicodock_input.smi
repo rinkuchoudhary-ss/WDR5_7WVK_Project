@@ -1,0 +1,17 @@
+Cc1c(F)c(N)cc(C(=O)Nc2cc(CCc3ccccn3)ccc2N2CCN(C)CC2)c1Cl	S671
+Cc1c(F)ccc(C(=O)Nc2cc(C#CCCCCO)ccc2N2CCN(C)CC2)c1Cl	S1079
+Cc1c(F)ccc(C(=O)Nc2cc(C#CCC3(O)CCCC3)ccc2N2CCN(C)CC2)c1Cl	S1578
+Cc1c(F)ccc(C(=O)Nc2cc(C#CCN3CCCC3)ccc2N2CCN(C)CC2)c1Cl	S1432
+Cc1c(F)ccc(C(=O)Nc2cc(C#CCN3CCCC3=O)ccc2N2CCN(C)CC2)c1Cl	S1397
+CN1CCN(c2ccc(-c3ccncc3)cc2C(=O)Nc2cc(C(F)(F)F)ccc2F)CC1	S946
+Cc1c(F)ccc(C(=O)Nc2cc(C#CC(C)(C)CN)ccc2N2CCN(C)CC2)c1Cl	S1054
+Cc1c(F)ccc(C(=O)Nc2cc(C#CCOc3ccccn3)ccc2N2CCN(C)CC2)c1Cl	S1081
+Cc1c(F)ccc(C(=O)Nc2cc(C#CCc3ccncc3)ccc2N2CCN(C)CC2)c1Cl	S325
+Cc1c(F)ccc(C(=O)Nc2cc(C#CC3(O)CCCCC3)ccc2N2CCN(C)CC2)c1Cl	S1575
+Cc1cc(C)c(F)c(C(=O)Nc2cc(C#CCCN)ccc2N2CCN(C)CC2)c1	S1215
+Cc1c(F)ccc(C(=O)Nc2cc(-c3ccncc3)ccc2N2CCN(CCO)CC2)c1Cl	S115
+CN1CCN(c2ccc(-c3cn(C)cn3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1	S1425
+COc1ncc(C(=O)Nc2cc(-c3ccc(C#N)cc3)ccc2N2CCN(C)CC2)c(C(F)(F)F)n1	S1285
+CCCCC(=O)NCC#Cc1ccc(N2CCN(C)CC2)c(NC(=O)c2ccc(F)c(C)c2Cl)c1	S568
+CN1CCN(c2cccc(C#CCNC(=O)c3ccc(C(=O)N(C)C)cc3)c2)CC1	S1687
+CN1CCN(c2ccc(C(=O)OC3CCCCC3)cc2NC(=O)c2ccc(S(C)(=O)=O)cc2)CC1	S1594

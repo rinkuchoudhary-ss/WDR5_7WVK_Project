@@ -1,0 +1,2 @@
+File name,Dataset,Orig num actives,Num actives,Num generated mols,Num unique gen mols,AUC ROC - 1NN,AUC ROC - RF,DOE score,LADS score,Doppelganger score mean,Doppelganger score max
+decoys_wdr5.smi,dude,75,75,7500,7483,0.6399595238095237,0.8678880952380952,0.08463588749709709,0.4677972059864791,0.22151881483014876,0.2713178294573643

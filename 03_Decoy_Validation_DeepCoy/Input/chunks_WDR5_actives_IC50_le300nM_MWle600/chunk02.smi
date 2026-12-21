@@ -1,0 +1,5 @@
+COC(=O)c1ccc(N2CCN(C)CC2)c(NC(=O)c2cc([N+](=O)[O-])c(F)c(C)c2Cl)c1
+Cc1c(F)ccc(C(=O)Nc2cc(C(=O)OC(C)C)ccc2N2CCN(C)CC2)c1Cl
+CCOC(=O)c1ccc(N2CCN(C)CC2)c(NC(=O)c2ccc(F)c(C)c2Cl)c1
+CN1CCN(c2ccc(-c3ccc([N+](=O)[O-])cc3)cc2NC(=O)c2cccc([N+](=O)[O-])c2)CC1
+Cc1c(F)c([N+](=O)[O-])cc(C(=O)Nc2cc(-c3ccc([N+](=O)[O-])cc3)ccc2N2CCN(C)CC2)c1Cl

@@ -1,0 +1,65 @@
+{
+    "timestamp": "2026-12-09 10:48:59",
+    "performance_summary": {
+        "accuracy": {
+            "value": 0.866667,
+            "level": "Good"
+        },
+        "roc_auc": {
+            "value": 0.91,
+            "level": "Very Good"
+        },
+        "f1_score": {
+            "value": 0.862434,
+            "level": "Good"
+        },
+        "precision": {
+            "value": 0.867424
+        },
+        "recall": {
+            "value": 0.866667
+        }
+    },
+    "overall_assessment": {
+        "best_metric": 0.91,
+        "worst_metric": 0.862434,
+        "average_performance": 0.8797003333333334
+    },
+    "suggestions": [
+        "Model performance is satisfactory",
+        "Consider model deployment for production use",
+        "Monitor performance on new data"
+    ],
+    "performance_reference": {
+        "Excellent": {
+            "accuracy": 0.95,
+            "roc_auc": 0.95,
+            "f1": 0.95
+        },
+        "Very Good": {
+            "accuracy": 0.9,
+            "roc_auc": 0.9,
+            "f1": 0.9
+        },
+        "Good": {
+            "accuracy": 0.85,
+            "roc_auc": 0.85,
+            "f1": 0.85
+        },
+        "Moderate": {
+            "accuracy": 0.8,
+            "roc_auc": 0.8,
+            "f1": 0.8
+        },
+        "Fair": {
+            "accuracy": 0.75,
+            "roc_auc": 0.75,
+            "f1": 0.75
+        },
+        "Poor": {
+            "accuracy": 0.7,
+            "roc_auc": 0.7,
+            "f1": 0.7
+        }
+    }
+}

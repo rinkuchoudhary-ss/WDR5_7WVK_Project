@@ -1,0 +1,44 @@
+{
+    "test_summary": {
+        "total_molecules": 46,
+        "successfully_processed": 46,
+        "has_ground_truth": true,
+        "threshold_used": 0.45972710847854614,
+        "accuracy": 0.7608695652173914
+    },
+    "model_info": {
+        "model_path": "./train_output_proj5_2/best_model.pth",
+        "num_node_features": 9,
+        "num_edge_features": 4
+    },
+    "prediction_summary": {
+        "mean_probability": 0.6114391088485718,
+        "std_probability": 0.3087041676044464,
+        "predicted_class_distribution": {
+            "0": 11,
+            "1": 35
+        }
+    },
+    "applicability_domain": {
+        "AD_BoundingBox": {
+            "inside": 42,
+            "total": 46,
+            "pct_inside": 91.3
+        },
+        "AD_Leverage_Inside": {
+            "inside": 42,
+            "total": 46,
+            "pct_inside": 91.3
+        },
+        "AD_kNN_Inside": {
+            "inside": 40,
+            "total": 46,
+            "pct_inside": 86.96
+        },
+        "AD_Overall": {
+            "inside": 37,
+            "total": 46,
+            "pct_inside": 80.43
+        }
+    }
+}

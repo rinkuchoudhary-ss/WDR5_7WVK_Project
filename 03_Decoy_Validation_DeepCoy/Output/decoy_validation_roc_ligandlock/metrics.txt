@@ -1,0 +1,25 @@
+
+============================================================
+ADV - Original Dataset Metrics
+============================================================
+Threshold: 10.0
+Accuracy: 0.0197
+ROC AUC: 0.5235
+PR AUC: 0.0192
+Sensitivity (Recall): 1.0000
+Specificity: 0.0000
+
+Confusion Matrix:
+[[   0 3731]
+ [   0   75]]
+
+ADV - Balanced Dataset Metrics
+Accuracy: 0.5000
+ROC AUC: 0.5209
+PR AUC: 0.4802
+Sensitivity (Recall): 1.0000
+Specificity: 0.0000
+
+Confusion Matrix (Balanced Dataset):
+[[   0 3731]
+ [   0 3731]]

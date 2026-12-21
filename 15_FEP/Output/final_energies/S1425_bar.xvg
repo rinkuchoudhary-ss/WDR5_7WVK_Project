@@ -1,0 +1,37 @@
+# This file was created Mon Dec 21 08:43:59 2026
+# Created by:
+#                       :-) GROMACS - gmx bar, 2023.3 (-:
+# 
+# Executable:   /usr/local/gromacs/bin/gmx
+# Data prefix:  /usr/local/gromacs
+# Working dir:  /home/ataul/rinku_p5_fep/S1425_R1/collected_mdps
+# Command line:
+#   gmx bar -f md0.xvg md10.xvg md11.xvg md12.xvg md13.xvg md14.xvg md15.xvg md16.xvg md17.xvg md18.xvg md19.xvg md1.xvg md20.xvg md2.xvg md3.xvg md4.xvg md5.xvg md6.xvg md7.xvg md8.xvg md9.xvg -o -oi
+# gmx bar is part of G R O M A C S:
+#
+# Great Red Oystrich Makes All Chemists Sane
+#
+@    title "Free energy differences"
+@    xaxis  label "\xl\f{}"
+@    yaxis  label "\xD\f{}G (kT)"
+@TYPE xydy
+ 0.500  1.44  0.05
+ 1.500  1.37  0.04
+ 2.500  1.06  0.04
+ 3.500  0.84  0.07
+ 4.500  1.05  0.06
+ 5.500  1.27  0.04
+ 6.500  1.34  0.04
+ 7.500  1.52  0.02
+ 8.500  1.66  0.05
+ 9.500  1.54  0.06
+10.500  1.40  0.03
+11.500  1.15  0.06
+12.500  0.90  0.12
+13.500  0.41  0.10
+14.500 -0.88  0.21
+15.500 -2.47  0.18
+16.500 -4.52  0.09
+17.500 -4.71  0.12
+18.500 -2.67  0.05
+19.500 -0.44  0.01

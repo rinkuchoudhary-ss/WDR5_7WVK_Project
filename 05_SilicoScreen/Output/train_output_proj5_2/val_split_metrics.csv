@@ -1,0 +1,2 @@
+split,num_samples,loss,accuracy,roc_auc,f1_score,precision,recall
+validation,30,0.385309,0.866667,0.91,0.862434,0.867424,0.866667

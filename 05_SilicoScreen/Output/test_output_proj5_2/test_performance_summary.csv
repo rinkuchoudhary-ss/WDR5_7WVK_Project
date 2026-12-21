@@ -1,0 +1,6 @@
+Metric,Value,Performance Level
+Accuracy,0.7608695652173914,Moderate
+ROC AUC,0.8035714285714285,Moderate
+F1 Score,0.7452940196568383,Moderate
+Precision,0.7723320158102768,Moderate
+Recall,0.7608695652173914,Moderate

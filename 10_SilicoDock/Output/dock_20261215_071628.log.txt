@@ -1,0 +1,10 @@
+2026-12-15 07:16:28,273 - INFO - Run log → ../../../Urgent_project/Project5/silicodock/output/dock_20261215_071628.log.txt
+2026-12-15 07:16:28,275 - INFO - Output directory: /mnt/c/Users/ADMIN/Desktop/SilicoScientia/AI_Docking_tool/RigiDiff/src_v8/../../../Urgent_project/Project5/silicodock/output
+2026-12-15 07:16:29,588 - INFO - Compute device: cuda  (torch threads=10)
+2026-12-15 07:16:29,625 - INFO - Loading diffusion model …
+2026-12-15 07:16:30,630 - INFO - v8 pose model loaded: ../models_v8_full/posenet_v8.pt  (epoch 27)
+2026-12-15 07:16:30,631 - INFO - Model ready.
+2026-12-15 07:16:30,689 - INFO - protein_cleaner: no hetero groups to strip in 7WVK_cleaned.pdb — already protein-only.
+2026-12-15 07:16:30,809 - INFO - protein_cleaner: cleaned receptor written -> ../../../Urgent_project/Project5/silicodock/output/7WVK_cleaned_clean.pdb
+2026-12-15 07:16:30,900 - INFO - Protein: ../../../Urgent_project/Project5/7WVK_cleaned.pdb  (cleaned -> ../../../Urgent_project/Project5/silicodock/output/7WVK_cleaned_clean.pdb)  (2354 atoms)
+2026-12-15 07:16:30,902 - INFO - Grid   : [-30.82  -4.25   0.22]  |  pocket: 342 atoms (r=15.0 Å)  element distribution: C=222, N=59, O=60, S=1

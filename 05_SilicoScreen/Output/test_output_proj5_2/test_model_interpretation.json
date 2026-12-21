@@ -1,0 +1,34 @@
+{
+    "performance_summary": {
+        "accuracy": {
+            "value": 0.7608695652173914,
+            "level": "Moderate"
+        },
+        "roc_auc": {
+            "value": 0.8035714285714285,
+            "level": "Moderate"
+        },
+        "f1": {
+            "value": 0.7452940196568383,
+            "level": "Moderate"
+        },
+        "precision": {
+            "value": 0.7723320158102768,
+            "level": "Moderate"
+        },
+        "recall": {
+            "value": 0.7608695652173914,
+            "level": "Moderate"
+        }
+    },
+    "overall_assessment": {
+        "average_performance": 0.7699116711485527,
+        "level": "Moderate",
+        "description": "Moderate performance, may need improvements."
+    },
+    "suggestions": [
+        "Collect more training data.",
+        "Try hyperparameter tuning.",
+        "Check for class imbalance."
+    ]
+}

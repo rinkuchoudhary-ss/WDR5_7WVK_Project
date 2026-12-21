@@ -1,0 +1,37 @@
+# This file was created Sat Dec 19 13:20:01 2026
+# Created by:
+#                       :-) GROMACS - gmx bar, 2023.3 (-:
+# 
+# Executable:   /usr/local/gromacs/bin/gmx
+# Data prefix:  /usr/local/gromacs
+# Working dir:  /home/ataul/rinku_p5_fep/S1215_R1/collected_mdps
+# Command line:
+#   gmx bar -f md0.xvg md10.xvg md11.xvg md12.xvg md13.xvg md14.xvg md15.xvg md16.xvg md17.xvg md18.xvg md19.xvg md1.xvg md20.xvg md2.xvg md3.xvg md4.xvg md5.xvg md6.xvg md7.xvg md8.xvg md9.xvg -o -oi
+# gmx bar is part of G R O M A C S:
+#
+# GROtesk MACabre and Sinister
+#
+@    title "Free energy differences"
+@    xaxis  label "\xl\f{}"
+@    yaxis  label "\xD\f{}G (kT)"
+@TYPE xydy
+ 0.500  0.76  0.12
+ 1.500  0.63  0.09
+ 2.500  0.62  0.08
+ 3.500  0.57  0.10
+ 4.500  0.53  0.03
+ 5.500  0.60  0.03
+ 6.500  0.79  0.03
+ 7.500  0.92  0.04
+ 8.500  0.99  0.05
+ 9.500  1.17  0.06
+10.500  1.05  0.09
+11.500  0.77  0.10
+12.500  0.46  0.09
+13.500 -0.37  0.08
+14.500 -1.65  0.22
+15.500 -4.11  0.12
+16.500 -5.02  0.24
+17.500 -4.27  0.11
+18.500 -2.60  0.02
+19.500 -0.43  0.03
